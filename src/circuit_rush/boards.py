@@ -43,3 +43,18 @@ class Board:
 
     def erase(self, cell):
         self.wires = {wire for wire in self.wires if cell not in wire}
+
+    def powered(self):
+        found = {self.source}
+        to_check = [self.souce]
+        while to_check:
+            cell = to_check.pop()
+            for direction in (UP, DOWN, LEFT, RIGHT):
+                neighbour = step(cell, direction)
+                if self.has_wire(cell, direction) and neighbour not in found:
+                    found.add(neighbour)
+                    to_check.append(neighbour)
+        return found
+
+    def lit_bulbs(self):
+        retur
