@@ -57,4 +57,7 @@ class Board:
         return found
 
     def lit_bulbs(self):
-        retur
+        return self.bulbs & self.powered()
+
+    def is_solved(self):
+        return self.lit_bulbs() == self.bulbs 
