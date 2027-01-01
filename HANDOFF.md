@@ -55,6 +55,7 @@ The `circuit-rush` command gives an import error until that file exists. That is
 ## AI use log
 - 2026-12-31: assistant made the folder, `.gitignore`, `pyproject.toml`, `PLAN.md`, `HANDOFF.md`. No game code.
 - 2026-12-31: Sparky asked for code to read on one screen and type on the other. Assistant wrote the milestone 1 hello window (about 20 lines) in chat for this. Counts as AI-written even when typed by hand: declare it.
+- 2027-01-01: assistant fixed one bug in `src/circuit_rush/boards.py`: deleted the two lines in `Board.__init__` that stored a "W" symbol as a single cell, because wires are pairs of cells. No code added.
 
 ## Commands
 Run from `circuit-rush/`.
