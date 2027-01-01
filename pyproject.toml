@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "circuit-rush"
+version = "0.0.1"
+description = "A terminal puzzle game: wire the circuit before the timer runs out."
+requires-python = ">=3.10"
+dependencies = ["textual>=8.2,<9"]
+# Add these once the files exist:
+# readme = "README.md"
+# license = "MIT"
+
+[project.optional-dependencies]
+dev = ["pytest", "textual-dev"]
+
+[project.scripts]
+circuit-rush = "circuit_rush.app:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/circuit_rush"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
