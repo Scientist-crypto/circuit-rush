@@ -1,4 +1,4 @@
-from circuit_rush.board import DOWN, UP, LEFT, RIGHT, Board, step
+from circuit_rush.boards import DOWN, UP, LEFT, RIGHT, Board, step
 
 
 def test_reads_the_level():

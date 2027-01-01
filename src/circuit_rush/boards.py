@@ -46,7 +46,7 @@ class Board:
 
     def powered(self):
         found = {self.source}
-        to_check = [self.souce]
+        to_check = [self.source]
         while to_check:
             cell = to_check.pop()
             for direction in (UP, DOWN, LEFT, RIGHT):
